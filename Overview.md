@@ -29,7 +29,7 @@ Those using XephEngine should be familiar with the following:
 
 **Component:** Implementation of functionality (this is where you will do most of your work). You can access pointers of other Components with GetComponent<>(); function, or Components from other GameObjects within the scene using FindObjectOfType<>();. Uses C:: namespace.
 
-_**Note:** GameObjects will often have a “main component” with the same name. O:: and C:: namespaces have been implemented to allow for this. O::Player will be the Player GameObject C::Player will be the Player’s main component. While Components should already have access to the C:: namespace, it is recommended that you still use “C::“ when addressing Components in order to keep your code clear. Generated files for GameObjects and Components will automatically have “C_ ” and “O_ ” ahead of the file name._
+_**Note:** GameObjects will often have a “main component” with the same name. O:: and C:: namespaces have been implemented to allow for this. O::Player will be the Player GameObject C::Player will be the Player’s main component. While Components should already have access to the C:: namespace, it is recommended that you still use “C::“ when addressing Components in order to keep your code clear. Generated files for GameObjects and Components will automatically have “C_” and “O_ ” ahead of the file name.
 
 **Window:** Manages window properties.
 
