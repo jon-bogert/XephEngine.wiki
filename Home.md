@@ -1,6 +1,6 @@
 # Overview
 
-XephEngine is a simple 2D Game Engine for C++. XephEngine uses the SFML graphics library and Box2D physics library. The engine down not have a GUI. Everything is implemented within C++ and Visual Studio (made using VS2022). For those familiar with the Unity Game Engine, XephEngine uses a similar structure, with a Scene containing GameObjects that can hold multiple Components (detail on this later on).
+XephEngine is a simple 2D Game Engine for C++. XephEngine uses the SFML graphics library and Box2D physics library. The engine does not have a GUI. Everything is implemented within C++ and Visual Studio (made using VS2022). For those familiar with the Unity Game Engine, XephEngine uses a similar structure, with a Scene containing GameObjects that can hold multiple Components (detail on this later on).
 
 ## Prerequisites
 
